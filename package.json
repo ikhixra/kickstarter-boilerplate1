@@ -1,0 +1,14 @@
+{
+  "name": "kickstarter",
+  "version": "1.0.0",
+  "description": "Kickstarter boilerplate API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "student",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
